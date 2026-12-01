@@ -1,0 +1,6 @@
+{
+  "name": "Musora Music Player",
+  "description": "Offline-first, AI-powered Android music player with Media3 ExoPlayer, on-device mood classification, smart shuffle, personalized playlists, and listening analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
